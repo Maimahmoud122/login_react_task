@@ -6,8 +6,8 @@ const[password,setPassword]=useState('');
 const [message, setMessage] = useState('');
 const authorized = [
     { id: 1, email: 'mai' ,password:'1234'},
-    { id: 2, email: 'basmala' ,password:'4567' },
-    { id: 3, email: 'kenzy' ,password:'7899' },
+    { id: 2, email: 'nada' ,password:'4567' },
+    { id: 3, email: 'shereen' ,password:'7899' },
   
   ];
   // const handleLogin=()=>{
@@ -29,9 +29,9 @@ const handleLogin = () => {
   }
 
   if (isMatched) {
-    setMessage("✅ Login successful!");
+    setMessage("Login successful!");
   } else {
-    setMessage("❌ Invalid email or password");
+    setMessage("Invalid email or password");
   }
 
 }
